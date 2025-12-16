@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<!--
+    Configuration TestNG pour l'exécution des tests
+    SauceDemo E-Commerce Test Suite
+    
+    Cette suite organise les tests en groupes et définit l'ordre d'exécution
+-->
+
+<suite name="SauceDemo Test Suite" verbose="1" parallel="false">
+    
+    <!-- Configuration globale -->
+    <parameter name="browser" value="chrome"/>
+    
+    <!-- Listeners pour les rapports et logs -->
+    <listeners>
+        <!-- Ajouter ici des listeners personnalisés si nécessaire -->
+    </listeners>
+    
+    <!-- Tests E2E SauceDemo -->
+    <test name="SauceDemo End-to-End Tests" preserve-order="true">
+        <classes>
+            <class name="com.automationpractice.tests.SauceDemoE2ETests">
+                <methods>
+                    <include name="testCompleteE2EPurchaseFlow"/>
+                    <include name="testMultipleProductsAddToCart"/>
+                    <include name="testCartModifications"/>
+                    <include name="testContinueShoppingWorkflow"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    
+</suite>

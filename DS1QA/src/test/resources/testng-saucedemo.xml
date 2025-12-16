@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<!--
+    Configuration TestNG pour SauceDemo uniquement
+    Cette suite exécute seulement les tests adaptés pour SauceDemo
+-->
+
+<suite name="SauceDemo Only Suite" verbose="1" parallel="false">
+    
+    <!-- Configuration globale -->
+    <parameter name="browser" value="chrome"/>
+    
+    <!-- Tests E2E SauceDemo uniquement -->
+    <test name="SauceDemo E2E Tests" preserve-order="true">
+        <classes>
+            <class name="com.automationpractice.tests.SauceDemoE2ETests"/>
+        </classes>
+    </test>
+    
+</suite>
